@@ -45,6 +45,74 @@
           <p>3</p>
         </article>
       </section>
+
+      <!-- task form  -->
+      <section>
+        <form>
+          <h2>Create Task Here</h2>
+
+          <fieldset>
+            <legend>Task information</legend>
+            <label for="title">Task Title:</label>
+            <input
+              type="text"
+              placeholder="task title"
+              minlength="4"
+              maxlength="20"
+              id="title"
+              name="title"
+
+              required
+            />
+            <br />
+            <label for="desc">Description</label>
+            <textarea
+              placeholder="write description here"
+              id="desc"
+              name="desc"
+              rows="10"
+              cols="30"
+            >
+            </textarea>
+          </fieldset>
+
+          <br />
+          <fieldset>
+            <legend>Task submittion</legend>
+            <label for="date">Due Date</label>
+            <input type="date" id="date" required />
+            <br />
+            <label for="priority">Task Priority</label>
+            <select id="priority"  name="priority"required>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+            </select>
+            <br />
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option>Personal</option>
+              <option>Education</option>
+              <option>Work</option>
+              <option>Health</option>
+              <option>Other</option>
+            </select>
+
+            <label for="status"> Task status </label>
+            <select id="status"name="status" required>
+              <option>Pending</option>
+              <option>In Progress</option>
+              <option>Completed</option>
+            </select>
+          </fieldset>
+          <fieldset>
+            <legend>Reminder</legend>
+            <label for="reminder">Task reminder </label>
+            <input type="checkbox" id="reminder"  name="reminder"/>
+          </fieldset>
+          <button type="submit">SUBMIT</button>
+        </form>
+      </section>
     </main>
   </body>
 </html>
