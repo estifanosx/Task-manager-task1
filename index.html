@@ -61,7 +61,6 @@
               maxlength="20"
               id="title"
               name="title"
-
               required
             />
             <br />
@@ -83,7 +82,7 @@
             <input type="date" id="date" required />
             <br />
             <label for="priority">Task Priority</label>
-            <select id="priority"  name="priority"required>
+            <select id="priority" name="priority" required>
               <option>Low</option>
               <option>Medium</option>
               <option>High</option>
@@ -99,7 +98,7 @@
             </select>
 
             <label for="status"> Task status </label>
-            <select id="status"name="status" required>
+            <select id="status" name="status" required>
               <option>Pending</option>
               <option>In Progress</option>
               <option>Completed</option>
@@ -108,10 +107,81 @@
           <fieldset>
             <legend>Reminder</legend>
             <label for="reminder">Task reminder </label>
-            <input type="checkbox" id="reminder"  name="reminder"/>
+            <input type="checkbox" id="reminder" name="reminder" />
           </fieldset>
           <button type="submit">SUBMIT</button>
         </form>
+      </section>
+
+      <!-- My tasks list  -->
+
+      <section id="tasks">
+        <h2>My Tasks</h2>
+
+        <article>
+          <h3>Complete Database Assignment</h3>
+          <p>Finish the logistics database project.</p>
+          <p>Due Date: December 15, 2026</p>
+          <p>Priority: High</p>
+          <p>Category: Education</p>
+          <p>Status: In Progress</p>
+          <input type="checkbox" id="task1" name="task1" />
+          <label for="task1">Mark as completed</label>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </article>
+
+        <article>
+          <h3>Study JavaScript</h3>
+          <p>Practice JavaScript functions and arrays.</p>
+          <p>Due Date: December 12, 2026</p>
+          <p>Priority: High</p>
+          <p>Category: Education</p>
+          <p>Status: Pending</p>
+          <input type="checkbox" id="task2" name="task2" />
+          <label for="task2">Mark as completed</label>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </article>
+
+        <article>
+          <h3>Exercise</h3>
+          <p>Complete a 30-minute workout.</p>
+          <p>Due Date: December 12, 2026</p>
+          <p>Priority: Medium</p>
+          <p>Category: Health</p>
+          <p>Status: Pending</p>
+          <input type="checkbox" id="task3" name="task3" />
+          <label for="task3">Mark as completed</label>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </article>
+
+        <article>
+          <h3>Organize My Room</h3>
+          <p>Clean and organize my study space.</p>
+          <p>Due Date: December 13, 2026</p>
+          <p>Priority: Low</p>
+          <p>Category: Personal</p>
+          <p>Status: Completed</p>
+          <input type="checkbox" id="task4" name="task4" checked />
+          <label for="task4">Mark as completed</label>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </article>
+
+        <article>
+          <h3>Finish Project Documentation</h3>
+          <p>Write the project README file.</p>
+          <p>Due Date: December 14, 2026</p>
+          <p>Priority: Medium</p>
+          <p>Category: Work</p>
+          <p>Status: In Progress</p>
+          <input type="checkbox" id="task5" name="task5" />
+          <label for="task5">Mark as completed</label>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </article>
       </section>
     </main>
   </body>
