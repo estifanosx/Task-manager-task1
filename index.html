@@ -213,7 +213,33 @@
     <p>Tasks that do not fit into the other categories.</p>
   </article>
 </section>
-
+<!-- search and filters  -->
+ <section id="filter">
+<h2>search and filter tasks</h2>
+<form>
+    <label for="search">Search tasks by name
+<input type="search" id='search' name="search" placeholder="search tasks">
+<br>
+<label for="select">select category</label>
+<select id="select" name="select">
+    <option>All category</option>
+    <option>personal</option>
+    <option>education</option>
+    <option>work</option>
+    <option>health</option>
+    <option>other</option>
+    
+</select>
+<label for="filter">Filter By syatus</label>
+<select id="filter" name="status-filter">
+    <option>pending</option>
+    <option>in progress</option>
+    <option>completed</option>
+</select>
+ <button type="submit">Apply Filters</button>
+    </label>
+</form>
+ </section>
     </main>
   </body>
 </html>
